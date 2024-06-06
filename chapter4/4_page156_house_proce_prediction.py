@@ -50,8 +50,8 @@ for i in range(k):
     all_scored.append(val_mae_loss)
 
 print(all_scored)
-print(np.mean(all_scored))
-
+print("K-fold eval: ", np.mean(all_scored))
+# print("K-fold eval: ", np.average(all_scored))
 
 
 
