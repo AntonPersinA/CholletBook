@@ -27,6 +27,7 @@ def get_model():
     model.compile(optimizer="rmsprop",
                   loss="sparse_categorical_crossentropy", #метки категориальные(размера (train_size, 10)), поэтому categorical_crossentropy не подойдет
                   metrics=["accuracy"])                   #так как метки это числа(размеры (train_size)), то sparse_categorical_crossentropy
+                                                          #стр 156
     return model
 
 
