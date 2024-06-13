@@ -51,7 +51,7 @@ def smooth_curve(points, factor=0.8):
     return smoothed_points
 
 
-def PlotSmoothCurve(pred_labels, label=None, factor=0.8, plot_original=False): # на вход массив с логами от метода fit [hist["accuracy"]],
+def PlotSmoothCurve(pred_labels, label=None, factor=0.8, plot_original=False): # на вход массив с логами от метода fit, например [hist["accuracy"]],
                                                                                # далее метку к ней для подписи ["accuracy"]
     # factor = max(factor, 0.999)
     if label is None:
