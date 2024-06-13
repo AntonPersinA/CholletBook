@@ -13,7 +13,7 @@ class PlotLoss(keras.callbacks.Callback):
         plt.clf()
         plt.plot(range(len(self.per_batch_losses[1:])),
                  self.per_batch_losses[1:],
-                 label="train batch loss")
+                 label="image500 batch loss")
         plt.xlabel(f"batches (epoch {epoch})")
         plt.ylabel("loss")
         plt.legend()
@@ -40,7 +40,7 @@ test_images = test_images.astype("float32") / 255
 
 
 model = keras.Sequential([
-    keras.layers.Dense(512, activation='relu'),
+    keras.layers.Dense(2, activation='relu'),
     keras.layers.Dense(10, activation='softmax')
 ])
 
@@ -56,11 +56,10 @@ callbacks_list = [
     )
 ]
 
-model.fit(train_images, train_labels,
-          epochs=20, batch_size=32,
+hist = model.fit(train_images, train_labels,
+          epochs=5, batch_size=32,
           callbacks=callbacks_list,
           validation_data=(test_images, test_labels))
-
 
 
 
