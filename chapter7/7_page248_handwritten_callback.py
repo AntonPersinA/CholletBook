@@ -40,7 +40,7 @@ test_images = test_images.astype("float32") / 255
 
 
 model = keras.Sequential([
-    keras.layers.Dense(2, activation='relu'),
+    keras.layers.Dense(256, activation='relu'),
     keras.layers.Dense(10, activation='softmax')
 ])
 
@@ -53,7 +53,8 @@ model.compile(
 callbacks_list = [
     keras.callbacks.TensorBoard(
         log_dir="/home/anton/PycharmProjects/pytorch_test1/SholletBook/chapter7/log"
-    )
+    ),
+    PlotLoss()
 ]
 
 hist = model.fit(train_images, train_labels,
