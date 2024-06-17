@@ -46,7 +46,7 @@ test_dataset = image_dataset_from_directory(
     batch_size=32
 )
 
-filters = 32
+filters = 8
 
 inputs = keras.Input(shape=(180, 180, 3))
 
@@ -85,7 +85,7 @@ callbacks_list = [
 
 
 hist = model.fit(x=train_dataset,
-                 epochs=30,
+                 epochs=15,
                  validation_data=val_dataset,
                  callbacks=callbacks_list)
 
