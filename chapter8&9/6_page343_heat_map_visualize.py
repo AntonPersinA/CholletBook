@@ -70,7 +70,6 @@ plt.show()
 # plt.matshow(heatmap)
 # plt.show()
 
-import matplotlib.cm as cm
 from matplotlib.pyplot import get_cmap
 
 img = keras.utils.load_img(img_path)
