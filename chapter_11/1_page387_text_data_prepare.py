@@ -28,11 +28,14 @@ text_vectorization.adapt(dataset)
 print(text_vectorization.get_vocabulary())
 
 
+vocabulary = text_vectorization.get_vocabulary()
+test_sentence = "I write, rewrite, and still rewrite again"
+encoded_sentence = text_vectorization(test_sentence)
+print(encoded_sentence)
 
-
-
-
-
+inverse_vocab = dict(enumerate(vocabulary))
+decoded_sentence = "".join(inverse_vocab[int(i)] + " " for i in encoded_sentence)
+print(decoded_sentence)
 
 
 
