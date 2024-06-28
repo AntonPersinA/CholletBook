@@ -52,7 +52,7 @@ model.compile(
 
 callbacks_list = [
     keras.callbacks.TensorBoard(
-        log_dir="/home/anton/PycharmProjects/pytorch_test1/SholletBook/chapter7/log"
+        log_dir="//SholletBook/chapter7/log"
     ),
     PlotLoss()
 ]
