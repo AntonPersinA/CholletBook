@@ -16,7 +16,7 @@ text_only_train_ds = train_ds.map(lambda x, y: x)
 
 
 max_length = 600
-max_tokens = 20000
+max_tokens = 20000 #это количество слов в словаре
 text_vectorization = keras.layers.TextVectorization(
     max_tokens=max_tokens,
     output_mode="int",
