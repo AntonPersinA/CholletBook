@@ -75,7 +75,7 @@ class TransformerDecoder(keras.layers.Layer):
 
     def call(self, inputs, encoder_outputs, mask=None):
         causal_mask = self.get_causal_attention_mask(inputs)
-        padding_mask = None
+        padding_mask = causal_mask # В книге None тут
         if mask is not None:
             padding_mask = tf.cast(
                 mask[:, tf.newaxis, :], dtype="int32")
