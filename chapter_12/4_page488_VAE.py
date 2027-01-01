@@ -121,7 +121,7 @@ class VAE(keras.Model):
 
 vae = VAE(encoder, decoder)
 vae.compile(optimizer=keras.optimizers.Adam(), run_eagerly=True)
-vae.fit(mnist_digits, epochs=1000, batch_size=128)
+vae.fit(mnist_digits, epochs=10, batch_size=128)
 
 
 

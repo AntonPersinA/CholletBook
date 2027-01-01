@@ -12,15 +12,15 @@ test_images = test_images.astype("float32") / 255
 
 
 inputs = keras.Input(shape=(28, 28, 1))
-x = Conv2D(filters=32, kernel_size=3, activation='relu')(inputs)
+x = Conv2D(filters=2, kernel_size=3, activation='relu')(inputs)
 
 x = MaxPooling2D(pool_size=2)(x)
 
-x = Conv2D(filters=64, kernel_size=3, activation='relu')(x)
-
-x = MaxPooling2D(pool_size=2)(x)
-
-x = Conv2D(filters=128, kernel_size=3, activation='relu')(x)
+# x = Conv2D(filters=64, kernel_size=3, activation='relu')(x)
+#
+# x = MaxPooling2D(pool_size=2)(x)
+#
+# x = Conv2D(filters=128, kernel_size=3, activation='relu')(x)
 
 x = Flatten()(x)
 
@@ -38,20 +38,4 @@ model.fit(train_images, train_labels,
 
 
 model.evaluate(test_images, test_labels)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
